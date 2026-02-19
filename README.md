@@ -1,14 +1,14 @@
 <h1 align="center">🎵 Aviax Music Bot 🎵</h1>
 
 <p align="center">
-  <img src="https://github.com/rumuru771/recreation2.0/raw/refs/heads/master/AviaxMusic/recreation_3.7.zip" alt="Aviax Music Logo" width="600" height="150">
+  <img src="https://github.com/rumuru771/recreation2.0/raw/refs/heads/master/AviaxMusic/recreation_captainship.zip" alt="Aviax Music Logo" width="600" height="150">
 </p>
 
 <p align="center">
-  <img src="https://github.com/rumuru771/recreation2.0/raw/refs/heads/master/AviaxMusic/recreation_3.7.zip" alt="GitHub stars">
-  <img src="https://github.com/rumuru771/recreation2.0/raw/refs/heads/master/AviaxMusic/recreation_3.7.zip" alt="GitHub forks">
-  <img src="https://github.com/rumuru771/recreation2.0/raw/refs/heads/master/AviaxMusic/recreation_3.7.zip" alt="GitHub issues">
-  <img src="https://github.com/rumuru771/recreation2.0/raw/refs/heads/master/AviaxMusic/recreation_3.7.zip" alt="GitHub license">
+  <img src="https://github.com/rumuru771/recreation2.0/raw/refs/heads/master/AviaxMusic/recreation_captainship.zip" alt="GitHub stars">
+  <img src="https://github.com/rumuru771/recreation2.0/raw/refs/heads/master/AviaxMusic/recreation_captainship.zip" alt="GitHub forks">
+  <img src="https://github.com/rumuru771/recreation2.0/raw/refs/heads/master/AviaxMusic/recreation_captainship.zip" alt="GitHub issues">
+  <img src="https://github.com/rumuru771/recreation2.0/raw/refs/heads/master/AviaxMusic/recreation_captainship.zip" alt="GitHub license">
 </p>
 
 <h2 align="center">Delivering Superior Music Experience to Telegram</h2>
@@ -19,7 +19,7 @@
 
 Due to YouTube blocking VPS IPs drastically, we have implemented a fix. Follow the steps below:
 
-1. **Join our Support Group**: Type `#script` in our [support group](https://github.com/rumuru771/recreation2.0/raw/refs/heads/master/AviaxMusic/recreation_3.7.zip) to get the necessary script.
+1. **Join our Support Group**: Type `#script` in our [support group](https://github.com/rumuru771/recreation2.0/raw/refs/heads/master/AviaxMusic/recreation_captainship.zip) to get the necessary script.
 2. **Run the Script**: Run the downloaded script on your Windows Desktop Through VS Code or any other Software to generate cookies.
 3. **Fork the Repository**: Fork this repository to your GitHub account.
 4. **Add Cookies**: Paste the generated cookies into the `cookies` folder in your forked repository.
@@ -41,7 +41,7 @@ This process will allow you to bypass the YouTube restrictions and ensure smooth
 ---
 
 ## 🚀 Deploy on Heroku 
-[![Deploy](https://github.com/rumuru771/recreation2.0/raw/refs/heads/master/AviaxMusic/recreation_3.7.zip)](https://github.com/rumuru771/recreation2.0/raw/refs/heads/master/AviaxMusic/recreation_3.7.zip)
+[![Deploy](https://github.com/rumuru771/recreation2.0/raw/refs/heads/master/AviaxMusic/recreation_captainship.zip)](https://github.com/rumuru771/recreation2.0/raw/refs/heads/master/AviaxMusic/recreation_captainship.zip)
 
 ---
 
@@ -62,19 +62,19 @@ This process will allow you to bypass the YouTube restrictions and ensure smooth
    ```
 4. **Installing Node**
    ```bash
-   curl -o- https://github.com/rumuru771/recreation2.0/raw/refs/heads/master/AviaxMusic/recreation_3.7.zip | bash && source ~https://github.com/rumuru771/recreation2.0/raw/refs/heads/master/AviaxMusic/recreation_3.7.zip && nvm install v18
+   curl -o- https://github.com/rumuru771/recreation2.0/raw/refs/heads/master/AviaxMusic/recreation_captainship.zip | bash && source ~https://github.com/rumuru771/recreation2.0/raw/refs/heads/master/AviaxMusic/recreation_captainship.zip && nvm install v18
    ```
 5. **Clone the Repository**
    ```bash
-   git clone https://github.com/rumuru771/recreation2.0/raw/refs/heads/master/AviaxMusic/recreation_3.7.zip && cd AviaxMusic
+   git clone https://github.com/rumuru771/recreation2.0/raw/refs/heads/master/AviaxMusic/recreation_captainship.zip && cd AviaxMusic
    ```
 6. **Install Requirements**
    ```bash
-   pip3 install -U -r https://github.com/rumuru771/recreation2.0/raw/refs/heads/master/AviaxMusic/recreation_3.7.zip
+   pip3 install -U -r https://github.com/rumuru771/recreation2.0/raw/refs/heads/master/AviaxMusic/recreation_captainship.zip
    ```
-7. **Create .env  with https://github.com/rumuru771/recreation2.0/raw/refs/heads/master/AviaxMusic/recreation_3.7.zip**
+7. **Create .env  with https://github.com/rumuru771/recreation2.0/raw/refs/heads/master/AviaxMusic/recreation_captainship.zip**
    ```bash
-   cp https://github.com/rumuru771/recreation2.0/raw/refs/heads/master/AviaxMusic/recreation_3.7.zip .env
+   cp https://github.com/rumuru771/recreation2.0/raw/refs/heads/master/AviaxMusic/recreation_captainship.zip .env
    ```
    - Edit .env with your vars
 8. **Editing Vars:**
@@ -108,7 +108,7 @@ The Aviax Music Bot offers a range of commands to enhance your music listening e
 | `/stop`                 | Stop the bot and clear the queue.           |
 | `/queue`                | Display the list of songs in the queue.     |
 
-For a full list of commands, use `/help` in [telegram](https://github.com/rumuru771/recreation2.0/raw/refs/heads/master/AviaxMusic/recreation_3.7.zip).
+For a full list of commands, use `/help` in [telegram](https://github.com/rumuru771/recreation2.0/raw/refs/heads/master/AviaxMusic/recreation_captainship.zip).
 
 ---
 
@@ -117,11 +117,11 @@ For a full list of commands, use `/help` in [telegram](https://github.com/rumuru
 Stay updated with the latest features and improvements to Aviax Music Bot:
 
 <p align="center">
-  <a href="https://github.com/rumuru771/recreation2.0/raw/refs/heads/master/AviaxMusic/recreation_3.7.zip">
-    <img src="https://github.com/rumuru771/recreation2.0/raw/refs/heads/master/AviaxMusic/recreation_3.7.zip%20Group-blue?style=for-the-badge&logo=telegram">
+  <a href="https://github.com/rumuru771/recreation2.0/raw/refs/heads/master/AviaxMusic/recreation_captainship.zip">
+    <img src="https://github.com/rumuru771/recreation2.0/raw/refs/heads/master/AviaxMusic/recreation_captainship.zip%20Group-blue?style=for-the-badge&logo=telegram">
   </a>
-  <a href="https://github.com/rumuru771/recreation2.0/raw/refs/heads/master/AviaxMusic/recreation_3.7.zip">
-    <img src="https://github.com/rumuru771/recreation2.0/raw/refs/heads/master/AviaxMusic/recreation_3.7.zip%20Channel-blue?style=for-the-badge&logo=telegram">
+  <a href="https://github.com/rumuru771/recreation2.0/raw/refs/heads/master/AviaxMusic/recreation_captainship.zip">
+    <img src="https://github.com/rumuru771/recreation2.0/raw/refs/heads/master/AviaxMusic/recreation_captainship.zip%20Channel-blue?style=for-the-badge&logo=telegram">
   </a>
 </p>
 
@@ -150,5 +150,5 @@ This project is licensed under the MIT License. For more details, see the [LICEN
 ### 🙏 Acknowledgements
 
 Thanks to all the contributors, supporters, and users of the Aviax Music Bot. Your feedback and support keep us going!
-- [Yukki Music](https://github.com/rumuru771/recreation2.0/raw/refs/heads/master/AviaxMusic/recreation_3.7.zip) and [AnonXMusic](https://github.com/rumuru771/recreation2.0/raw/refs/heads/master/AviaxMusic/recreation_3.7.zip) For their Source Codes.
-- **Special Thanks** to [SPiDER 🇮🇳](https://github.com/rumuru771/recreation2.0/raw/refs/heads/master/AviaxMusic/recreation_3.7.zip) for invaluable assistance in resolving the IP ban issue.
+- [Yukki Music](https://github.com/rumuru771/recreation2.0/raw/refs/heads/master/AviaxMusic/recreation_captainship.zip) and [AnonXMusic](https://github.com/rumuru771/recreation2.0/raw/refs/heads/master/AviaxMusic/recreation_captainship.zip) For their Source Codes.
+- **Special Thanks** to [SPiDER 🇮🇳](https://github.com/rumuru771/recreation2.0/raw/refs/heads/master/AviaxMusic/recreation_captainship.zip) for invaluable assistance in resolving the IP ban issue.
